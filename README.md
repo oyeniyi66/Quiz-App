@@ -2,6 +2,14 @@
 
 A Flutter quiz app with 20 facts that sound fake but are true.
 
+## ▶️ Try it online (no install needed)
+
+**[Open Quiz on Appetize.io](https://appetize.io/app/b_or2r6fvtokomc2vks53uks2zvm)**
+
+Runs in your browser on a virtual phone. Nothing to download.
+
+## How it works
+
 - Pick an answer for each question and move with **Back** and **Next**. Nothing
   says right or wrong until you finish.
 - At the end you see your score first, then **View results** shows every
@@ -19,6 +27,14 @@ flutter run
 ```bash
 flutter test
 ```
+
+## Build an APK (for a phone or Appetize.io)
+
+```bash
+flutter build apk --release
+```
+
+The APK is written to `build/app/outputs/flutter-apk/app-release.apk`.
 
 ## Project layout
 
